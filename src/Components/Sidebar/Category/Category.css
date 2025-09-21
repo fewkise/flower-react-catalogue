@@ -1,0 +1,50 @@
+.sidebar-title {
+    font-size: 22px;
+    font-weight: normal;
+}
+.sidebar-label-container {
+    display: block;
+    cursor: pointer;
+    position: relative;
+    padding-left: 20px;
+    -webkit-user-select:none;
+    -moz-user-select: none;
+    -ms-user-select:none;
+    user-select: none;
+    transition: 0.5s;
+    padding-bottom: 10px;
+}
+.sidebar-label-container input {
+    opacity: 0;
+    transition: 0.5s;
+}
+.sidebar-label-container:hover input ~.checkmark{
+    background-color: red;
+}
+.sidebar-label-container input:checked ~.checkmark{
+    background-color: red;
+}
+.sidebar-label-container input:checked ~.checkmark::after{
+    display: block;
+}
+.checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 20px;
+    transition: 0.5s;
+    width: 20px;
+    background-color: pink;
+    border-radius: 50%;
+    &::after {
+        content: "";
+        position: absolute;
+        display: none;
+        top: 6.4px;
+        left: 6.4px;
+        width: 7px;
+        height: 7px;
+        background-color: rgb(253, 255, 242);
+        border-radius: 50%;
+    }
+}

@@ -1,0 +1,574 @@
+
+
+{
+    "product": [
+        {
+            "id": "1",
+            "name": "Strawberry Cupid Cake Lip Cream",
+            "category": "Lips",
+            "description": "Velvety matte lip cream in a mini jar—an on-the-go dessert for your lips.",
+            "baseprise": "100",
+            "priceRange": "100",
+            "photo": [
+                {
+                    "img": "http://localhost:3001/images/ton1.png",
+                    "label": "Color – V01 Vanitea",
+                    "color": "#ff7dd1"
+                },
+                {
+                    "img": "http://localhost:3001/images/ton2.png",
+                    "label": "Color – V02 Souffle",
+                    "color": "#ff7d8c"
+                },
+                {
+                    "img": "http://localhost:3001/images/ton3.png",
+                    "label": "Color – V03 Croissant",
+                    "color": "#e37dff"
+                }
+            ],
+            "params": [
+                {
+                    "name": "Бонус",
+                    "value": "Упаковка",
+                    "price": "80",
+                    "sortingOrder": 3
+                },
+                {
+                    "name": "Бонус",
+                    "value": "Милая коробочка",
+                    "price": "180",
+                    "sortingOrder": 4
+                },
+                {
+                    "name": "Бонус",
+                    "value": "Нет",
+                    "price": "0",
+                    "sortingOrder": 4
+                }
+                
+            ],
+            "colors":[
+                "#ff7dd1",
+                "#ff7d8c",
+                "#e37dff"
+            ],
+            "info": [
+                {
+                    "name":"About product",
+                    "value":"A soft pink rose with a petal-like sheen — tender, dreamy, and subtly radiant, giving cheeks a natural, gentle flush. Glow naturally with ultra-fine pearlescent powder that catches the light for a soft, radiant finish.The airy, weightless formula blends effortlessly without feeling powdery."
+                },
+                {
+                    "name":"Shipping and returns",
+                    "value":"Free shipping on non-U.S. orders over $100+. Free ground shipping on U.S. orders over $100+ Perfumes are not included in free shipping and need $20 for shipping separately."
+                    
+                }
+            ]
+        },
+        {
+            "id": "2",
+            "name": "Strawberry Rococo Cloud Lip Cream",
+            "category": "Lips",
+            "priceRange": "150",
+            "description": "Cloud-like comfort with velvety smooth color that stays fresh and flawless all day.",
+            "baseprise": "150",
+            "photo": [
+                {
+                    "img": "http://localhost:3001/images/tonik1.png",
+                    "label": "Color – S09 Strawberry Crown",
+                    "sortingOrder": 2,
+                    "color": "#ff7dd1"
+                },
+                {
+                    "img": "http://localhost:3001/images/tonic2.png",
+                    "label": "Color – S08 Velvet Redwood",
+                    "sortingOrder": 1,
+                    "color": "#ff7d8c"
+                },
+                {
+                    "img": "http://localhost:3001/images/tonic3.png",
+                    "label": "Color – S07 Lychee Tea",
+                    "sortingOrder": 1,
+                    "color": "#e37dff"
+                }
+            ],
+            "params": [
+                {
+                    "name": "Бонус",
+                    "value": "Упаковка",
+                    "price": "80",
+                    "sortingOrder": 3
+                },
+                {
+                    "name": "Бонус",
+                    "value": "Милая коробочка",
+                    "price": "180",
+                    "sortingOrder": 4
+                },
+                {
+                    "name": "Бонус",
+                    "value": "Нет",
+                    "price": "0",
+                    "sortingOrder": 4
+                }
+                
+            ],
+            "colors":[
+                "#ff7dd1",
+                "#ff7d8c",
+                "#e37dff"
+            ],
+            "info": [
+                {
+                    "name":"About product",
+                    "value":"A soft pink rose with a petal-like sheen — tender, dreamy, and subtly radiant, giving cheeks a natural, gentle flush. Glow naturally with ultra-fine pearlescent powder that catches the light for a soft, radiant finish.The airy, weightless formula blends effortlessly without feeling powdery."
+                },
+                {
+                    "name":"Shipping and returns",
+                    "value":"Free shipping on non-U.S. orders over $100+. Free ground shipping on U.S. orders over $100+ Perfumes are not included in free shipping and need $20 for shipping separately."
+                    
+                }
+            ]
+        },
+        {
+            "id": "3",
+            "name": "The Sweetie Bear Silk Satin Blush",
+            "category": "Blush",
+            "priceRange": "220",
+            "description": "A sweet sandwich cookie, crafted for your romantic autumn-winter fairytale.",
+            "baseprise": "220",
+            "photo": [
+                {
+                    "img": "http://localhost:3001/images/blush1.png",
+                    "label": "Color – 02 Garden Picnic",
+                    "sortingOrder": 2,
+                    "color": "#ff7dd1"
+                },
+                {
+                    "img": "http://localhost:3001/images/blush2.png",
+                    "label": "Color – S01 Shimmer Souffle",
+                    "sortingOrder": 1,
+                    "color": "#ff7d8c"
+                },
+                {
+                    "img": "http://localhost:3001/images/blush3.png",
+                    "label": "Color – 04 Berry Parfait",
+                    "sortingOrder": 1,
+                    "color": "#e37dff"
+                }
+            ],
+            "params": [
+                {
+                    "name": "яркость",
+                    "value": "мягкая",
+                    "price": "210",
+                    "sortingOrder": 1
+                },
+                {
+                    "name": "яркость",
+                    "value": "средняя",
+                    "price": "250",
+                    "sortingOrder": 2
+                },
+                {
+                    "name": "цвет свечения",
+                    "value": "тёплый белый",
+                    "price": "220",
+                    "sortingOrder": 3
+}
+            ],
+            "colors":[
+                "#ff7dd1",
+                "#ff7d8c",
+                "#e37dff"
+            ],
+            "info": [
+                {
+                    "name":"About product",
+                    "value":"A soft pink rose with a petal-like sheen — tender, dreamy, and subtly radiant, giving cheeks a natural, gentle flush. Glow naturally with ultra-fine pearlescent powder that catches the light for a soft, radiant finish.The airy, weightless formula blends effortlessly without feeling powdery."
+                },
+                {
+                    "name":"Shipping and returns",
+                    "value":"Free shipping on non-U.S. orders over $100+. Free ground shipping on U.S. orders over $100+ Perfumes are not included in free shipping and need $20 for shipping separately."
+                    
+                }
+            ]
+        },
+        {
+            "id": "4",
+            "name": "Shell's Jewel Nourishing Lip Glaze",
+            "description": "Plumping, shimmering, hydrating—like a kiss from the sea.",
+            "baseprise": "300",
+            "priceRange": "300",
+            "category": "Lips",
+            "photo": [
+                {
+                    "img": "http://localhost:3001/images/lip1.png",
+                    "label": "Color – P01 Champagne Pearl",
+                    "sortingOrder": 2,
+                    "color": "#ff7dd1"
+                
+                },
+                {
+                    "img": "http://localhost:3001/images/lip2.png",
+                    "label": "Color – P02 Stellar Nacre",
+                    "sortingOrder": 1,
+                    "color": "#ff7d8c"
+                },
+                {
+                    "img": "http://localhost:3001/images/lip3.png",
+                    "label": "Color – P03 Candy Slush",
+                    "sortingOrder": 1,
+                    "color": "#e37dff"
+                
+                }
+            ],
+            "params": [
+                {
+                    "name": "цвет гривы",
+                    "value": "радужный",
+                    "price": "320",
+                    "sortingOrder": 1
+                },
+                {
+                    "name": "размер",
+                    "value": "средний",
+                    "price": "300",
+                    "sortingOrder": 2
+                }
+            ],
+            "colors":[
+                "#ff7dd1",
+                "#ff7d8c",
+                "#e37dff"
+            ],
+            "info": [
+                {
+                    "name":"About product",
+                    "value":"A soft pink rose with a petal-like sheen — tender, dreamy, and subtly radiant, giving cheeks a natural, gentle flush. Glow naturally with ultra-fine pearlescent powder that catches the light for a soft, radiant finish.The airy, weightless formula blends effortlessly without feeling powdery."
+                },
+                {
+                    "name":"Shipping and returns",
+                    "value":"Free shipping on non-U.S. orders over $100+. Free ground shipping on U.S. orders over $100+ Perfumes are not included in free shipping and need $20 for shipping separately."
+                    
+                }
+            ]
+        },
+        {
+            "id": "5",
+            "name": "Strawberry Cupid Hand Mirror",
+            "description": "A mirror fit for a fairytale. The sweet strawberry cake design, complete with piped ‘cream’ and strawberries, is paired with a golden Cupid for the perfect blend of sweetness and romance.",
+            "baseprise": "180",
+            "priceRange": "180",
+            "category": "Equipment",
+            "photo": [
+                {
+                    "img": "http://localhost:3001/images/mirror3.png",
+                    "label": "Color – Red Velvet",
+                    "sortingOrder": 2,
+                    "color": "#ff7dd1"
+                },
+                {
+                    "img": "http://localhost:3001/images/mirror2.png",
+                    "label": "Color – Milk Shake",
+                    "sortingOrder": 1,
+                    "color": "#ff7d8c"
+                },
+                {
+                    "img": "http://localhost:3001/images/mirror3.png",
+                    "label": "Color – Milky Pink",
+                    "sortingOrder": 1,
+                    "color": "#e37dff"
+                }
+            ],
+            "params": [
+                {
+                    "name": "форма глаз",
+                    "value": "большие",
+                    "price": "180",
+                    "sortingOrder": 1
+                },
+                {
+                    "name": "шёрстка",
+                    "value": "пушистая",
+                    "price": "200",
+                    "sortingOrder": 2
+                }
+            ],
+            "colors":[
+                "#ff7dd1",
+                "#ff7d8c",
+                "#e37dff"
+            ],
+            "info": [
+                {
+                    "name":"About product",
+                    "value":"A soft pink rose with a petal-like sheen — tender, dreamy, and subtly radiant, giving cheeks a natural, gentle flush. Glow naturally with ultra-fine pearlescent powder that catches the light for a soft, radiant finish.The airy, weightless formula blends effortlessly without feeling powdery."
+                },
+                {
+                    "name":"Shipping and returns",
+                    "value":"Free shipping on non-U.S. orders over $100+. Free ground shipping on U.S. orders over $100+ Perfumes are not included in free shipping and need $20 for shipping separately."
+                    
+                }
+            ]
+        },
+        {
+            "id": "6",
+            "name": "Shell's Jewel Angled Blush Brush",
+            "description": "Tucked away in the mermaid's treasure chest is an angled blush brush unlike any other.",
+            "baseprise": "260",
+            "priceRange": "260",
+            "category": "Equipment",
+            "photo": [
+                {
+                    "img": "http://localhost:3001/images/brush1.png",
+                    "label": "Color – Crystal Blue",
+                    "sortingOrder": 2,
+                    "color": "#e37dff"
+                },
+                {
+                    "img": "http://localhost:3001/images/brush2.png",
+                    "label": "Color – Crystal Pink",
+                    "sortingOrder": 1,
+                    "color": "#ff7dd1"
+                }
+            ],
+            "params": [
+                {
+                    "name": "огонь",
+                    "value": "искусственный",
+                    "price": "260",
+                    "sortingOrder": 1
+                },
+                {
+                    "name": "цвет",
+                    "value": "зеленый мята",
+                    "price": "280",
+                    "sortingOrder": 2
+                }
+            ],
+            "colors":[
+                "#ff7dd1",
+                "#e37dff"
+            ],
+            "info": [
+                {
+                    "name":"About product",
+                    "value":"A soft pink rose with a petal-like sheen — tender, dreamy, and subtly radiant, giving cheeks a natural, gentle flush. Glow naturally with ultra-fine pearlescent powder that catches the light for a soft, radiant finish.The airy, weightless formula blends effortlessly without feeling powdery."
+                },
+                {
+                    "name":"Shipping and returns",
+                    "value":"Free shipping on non-U.S. orders over $100+. Free ground shipping on U.S. orders over $100+ Perfumes are not included in free shipping and need $20 for shipping separately."
+                    
+                }
+            ]
+        },
+        {
+            "id": "7",
+            "name": "Strawberry Cupid Hair Clip",
+            "description": "Underwater fantasy for everyday wear. Accessorize your hair with a touch of oceanic elegance.",
+            "baseprise": "50",
+            "priceRange": "50",
+            "category": "Equipment",
+            "photo": [
+                {
+                    "img": "http://localhost:3001/images/clip1.png",
+                    "label": "Color – Strawberry Pink",
+                    "sortingOrder": 2,
+                    "color": "#e37dff"
+                },
+                {
+                    "img": "http://localhost:3001/images/clip2.png",
+                    "label": "Color – Strawberry Red",
+                    "sortingOrder": 1,
+                     "color": "#ff7dd1"
+                }
+            ],
+            "params": [
+                {
+                    "name": "материал",
+                    "value": "сатин",
+                    "price": "90",
+                    "sortingOrder": 1
+                },
+                {
+                    "name": "размер",
+                    "value": "мини",
+                    "price": "70",
+                    "sortingOrder": 2
+                }
+            ],
+            "colors":[
+                "#ff7dd1",
+                "#e37dff"
+            ],
+            "info": [
+                {
+                    "name":"About product",
+                    "value":"A soft pink rose with a petal-like sheen — tender, dreamy, and subtly radiant, giving cheeks a natural, gentle flush. Glow naturally with ultra-fine pearlescent powder that catches the light for a soft, radiant finish.The airy, weightless formula blends effortlessly without feeling powdery."
+                },
+                {
+                    "name":"Shipping and returns",
+                    "value":"Free shipping on non-U.S. orders over $100+. Free ground shipping on U.S. orders over $100+ Perfumes are not included in free shipping and need $20 for shipping separately."
+                    
+                }
+            ]
+        },
+        {
+            "id": "8",
+            "name": "Little Angel Cream Blush",
+            "description": "A creamy balm-to-powder blush that melts into skin, creating a fresh, natural flush with buildable color.",
+            "baseprise": "200",
+            "priceRange": "200",
+            "category": "Blush",
+            "photo": [
+                {
+                    "img": "http://localhost:3001/images/creamblush.png",
+                    "label": "Color – 01 Flaming Heart",
+                    "sortingOrder": 2,
+                    "color": "#ff7dd1"
+                },
+                {
+                    "img": "http://localhost:3001/images/creamblush2.png",
+                    "label": "Color – 04 Rose Ashes",
+                    "sortingOrder": 1,
+                    "color":"#e37dff"
+                },
+                {
+                    "img": "http://localhost:3001/images/creamblush3.png",
+                    "label": "olor – 05 Fingertip Stellar",
+                    "sortingOrder": 1,
+                    "color":"#ff7d8c"
+                }
+            ],
+            "params": [
+                {
+                    "name": "рисунок",
+                    "value": "маленькие сердечки",
+                    "price": "60",
+                    "sortingOrder": 1
+                },
+                {
+                    "name": "цвет",
+                    "value": "пастельный мятный",
+                    "price": "60",
+                    "sortingOrder": 2
+                }
+            ],
+            "colors":[
+                "#ff7dd1",
+                "#ff7d8c",
+                "#e37dff"
+            ],
+            "info": [
+                {
+                    "name":"About product",
+                    "value":"A soft pink rose with a petal-like sheen — tender, dreamy, and subtly radiant, giving cheeks a natural, gentle flush. Glow naturally with ultra-fine pearlescent powder that catches the light for a soft, radiant finish.The airy, weightless formula blends effortlessly without feeling powdery."
+                },
+                {
+                    "name":"Shipping and returns",
+                    "value":"Free shipping on non-U.S. orders over $100+. Free ground shipping on U.S. orders over $100+ Perfumes are not included in free shipping and need $20 for shipping separately."
+                    
+                }
+            ]
+        },
+        {
+            "id": "9",
+            "name": "Little Angel Cream Blush",
+            "description": "мишка, который хранит теплые объятия для снов",
+            "baseprise": "210",
+            "photo": [
+                {
+                    "img": "путь/до/файла/bear1.jpg",
+                    "label": "фото сонного мишки",
+                    "sortingOrder": 2
+                },
+                {
+                    "img": "путь/до/файла/bear2.jpg",
+                    "label": "второе фото сонного мишки",
+                    "sortingOrder": 1
+                }
+            ],
+            "params": [
+                {
+                    "name": "музыкальный модуль",
+                    "value": "да",
+                    "price": "260",
+                    "sortingOrder": 1
+                },
+                {
+                    "name": "музыкальный модуль",
+                    "value": "нет",
+                    "price": "210",
+                    "sortingOrder": 2
+                }
+            ]
+        },
+        {
+            "id": "10",
+            "name": "волшебная книжка-нежность",
+            "description": "иллюстрированная книжка с добрыми историями",
+            "baseprise": "140",
+            "photo": [
+                {
+                    "img": "путь/до/файла/book1.jpg",
+                    "label": "фото волшебной книжки",
+                    "sortingOrder": 2
+                },
+                {
+                    "img": "путь/до/файла/book2.jpg",
+                    "label": "второе фото волшебной книжки",
+                    "sortingOrder": 1
+                }
+            ],
+            "params": [
+                {
+                    "name": "формат",
+                    "value": "мини",
+                    "price": "140",
+                    "sortingOrder": 1
+                },
+                {
+                    "name": "формат",
+                    "value": "стандарт",
+                    "price": "220",
+                    "sortingOrder": 2
+                }
+            ]
+        },
+        {
+            "id": "11",
+            "name": "пузырьковый брелок",
+            "description": "маленький брелок, который тихо поёт при прикосновении",
+            "baseprise": "80",
+            "photo": [
+                {
+                    "img": "путь/до/файла/keychain1.jpg",
+                    "label": "фото пузырькового брелока",
+                    "sortingOrder": 2
+                },
+                {
+                    "img": "путь/до/файла/keychain2.jpg",
+                    "label": "второе фото пузырькового брелока",
+                    "sortingOrder": 1
+                }
+            ],
+            "params": [
+                {
+                    "name": "цвет",
+                    "value": "лунный перламутр",
+                    "price": "80",
+                    "sortingOrder": 1
+                },
+                {
+                    "name": "функция",
+                    "value": "со звуком",
+
+"price": "100",
+                    "sortingOrder": 2
+                }
+            ]
+        }
+
+        
+]  
+}
